@@ -1,0 +1,14 @@
+@media (max-width: 991px) {
+  .hero-section .carousel-item { height: 80vh; }
+}
+
+@media (max-width: 767px) {
+  .section-padding { padding: 70px 0; }
+  .carousel-caption { font-size: 0.9rem; }
+  .video-card iframe { height: 180px; }
+}
+
+@media (max-width: 480px) {
+  .hero-section .carousel-item { height: 70vh; }
+  .section-title { font-size: 1.5rem; }
+}
